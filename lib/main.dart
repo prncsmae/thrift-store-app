@@ -12,8 +12,8 @@ import 'pages/item/item_detail_page.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Supabase.initialize(
-    url: 'https://hooouunenfoafuwncmnn.supabase.co',
-    anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhvb291dW5lbmZvYWZ1d25jbW5uIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTkxMTI2OTYsImV4cCI6MjA3NDY4ODY5Nn0.yseCZsHrOgMpm__W47HIeEWV2uoaAOQKvgZm63LYDgs',
+    url: 'https://jelifgvmekniagemouch.supabase.co',
+    anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImplbGlmZ3ZtZWtuaWFnZW1vdWNoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTkxOTQzNDEsImV4cCI6MjA3NDc3MDM0MX0.i4x-zyQ2GNbj0xlBbbOY6VLeaWf1kD-OUIT9VY9LO5w',
   );
   runApp(const App());
 }
